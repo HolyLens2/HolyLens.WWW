@@ -223,7 +223,7 @@ export default function Home() {
             <div><small>Contact</small><a href="mailto:info@holylens.com">info@holylens.com</a><a href="mailto:sales@holylens.com">sales@holylens.com</a></div>
           </div>
         </div>
-        <div className="footer-bottom"><span>HolyLens (Shanghai) Medical Devices Co., Ltd.</span><span>Address: 4F, Liuhe Building, No. 59 North Yunnan Road, Huangpu District, Shanghai</span><a href="#top">Back to top ↑</a></div>
+        <div className="footer-bottom"><span>HolyLens (Shanghai) Medical Devices Co., Ltd. <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">沪ICP备2022018792号-3</a></span><span>Address: 4F, Liuhe Building, No. 59 North Yunnan Road, Huangpu District, Shanghai</span><a href="#top">Back to top ↑</a></div>
       </footer>
     </main>
   );
